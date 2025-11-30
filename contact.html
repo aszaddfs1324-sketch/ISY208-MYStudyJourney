@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Information</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Contact Information</h1>
+<p>You can contact me using the form below.</p>
+</header>
+
+<img src="email.png" width="150" height="150">
+
+
+<main>
+<h3>Contact Form:</h3>
+
+<form onsubmit="return validateForm()">
+
+Name:
+<br>
+<input type="text" id="name">
+<br><br>
+
+Email:
+<br>
+<input type="email" id="email">
+<br><br>
+
+Message:
+<br>
+<textarea id="message" rows="4" cols="40"></textarea>
+
+<br><br>
+<input type="submit" value="Submit">
+</form>
+</main>
+
+<nav>
+<h3>Website pages:</h3>
+
+<a href="index.html">Welcome Page </a>
+<br>
+<a href="about.html">About the Student</a>
+<br>
+<a href="skills.html">Skills and Abilities</a>
+<br>
+<a href="contact.html">Contact Information</a>
+<br>
+</nav>
+
+<button onclick="window.location.href='index.html'">Back to home Page</button>
+<footer>
+<p>ISY208 project Me study journey.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
